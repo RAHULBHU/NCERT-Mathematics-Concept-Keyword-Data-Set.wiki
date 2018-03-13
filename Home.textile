@@ -50,3 +50,34 @@ square roots to cube roots, fourth roots
 Rationalise the denominator
 rationalising the denominator
 laws of exponents
+
+POLYNOMIALS
+algebraic expressions
+algebraic identities
+factorisation
+polynomial
+Remainder Theorem
+Factor Theorem
+Polynomials in One Variable
+square
+perimeter
+terms of the polynomial
+oefficient
+constant polynomials
+zero polynomial
+exponent
+whole number
+monomials
+binomials
+trinomials
+degree of the polynomial
+linear polynomial
+quadratic polynomial
+cubic polynomial
+Zeroes of a Polynomial
+remainder
+dividend
+quotient
+divisor
+Factorisation of Polynomials
+
